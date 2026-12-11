@@ -8,7 +8,7 @@ void mainImage( out vec4 fragColor, in vec2 fragCoord )
   vec3 sky = vec3(0.1, 0.05, 0.3);
 
   float t = iTime ;
-  float bend = sin(uv.x * 4.0) * 0.05;
+  float bend = sin(uv.x * 20.0) * 0.05;
   float h = uv.y + bend;
 
   vec3 col = mix(sun, sky, smoothstep(0.0, 1.0, h));
