@@ -31,6 +31,7 @@ void mainImage(out vec4 fragColor, in vec2 fragCoord) {
     float twinkle = 0.5 + 0.5*sin(iTime * 3.0 + random * 20.0);
     float star = step(0.98, random) * twinkle;
     vec3 stars = vec3(star);
+    col = mix(col, row, 0.5);
     col = stars+col;
     vec3 finalColor = mix(col, paint, circle);
     fragColor = vec4(finalColor, 1.0);
