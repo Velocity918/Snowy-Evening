@@ -2,8 +2,8 @@
   "ver": "0.1",
   "info": {
     "id": "",
-    "name": "",
-    "description": "",
+    "name": "Snowy Evening",
+    "description": "This shader shows a ball moving one screen with a very abstract background almost like the starry night.",
     "tags": []
   },
   "renderpass": [
